@@ -79,6 +79,11 @@ vim.opt.smartcase = true
 -- never ever make my terminal beep
 vim.opt.vb = true
 
+-- Ghostty's tmux mapping renders this insert-mode request as a steady bar.
+if vim.env.TMUX and vim.env.TERM_PROGRAM == "tmux" and vim.env.GHOSTTY_RESOURCES_DIR then
+        vim.opt.guicursor:append("i-ci-ve:blinkwait1-blinkon1-blinkoff1")
+end
+
 -- more useful diffs (nvim -d)
 --- by ignoring whitespace
 vim.opt.diffopt:append("iwhite")
@@ -232,6 +237,8 @@ vim.api.nvim_create_autocmd("Filetype", {
         group = text,
         command = "setlocal spell tw=80 colorcolumn=81",
 })
+-- zig: conform handles `zig fmt` on save, so disable the built-in ftplugin's autosave
+vim.g.zig_fmt_autosave = 0
 
 -------------------------------------------------------------------------------
 --
@@ -797,7 +804,7 @@ require("lazy").setup({
                                         local client = vim.lsp.get_client_by_id(args.data.client_id)
                                         if client then
                                                 client.server_capabilities.semanticTokensProvider = nil
-                                        end
+                                        end 
 
                                         local map = function(keys, fn, desc)
                                                 vim.keymap.set("n", keys, fn, { buffer = args.buf, desc = desc })

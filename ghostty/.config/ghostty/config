@@ -22,6 +22,7 @@ palette = 14=#76b9b1
 palette = 15=#dedede
 
 cursor-style = "block"
+shell-integration-features = no-cursor
 cursor-color = "#b5b5b5"
 cursor-text = cell-background
 
@@ -29,9 +30,9 @@ command = /opt/homebrew/bin/fish
 
 mouse-hide-while-typing = true
 
-font-family = "Monaco"
+font-family = "SF Mono"
 font-feature = -calt, -liga, -dlig
-font-size = 13
+font-size = 14
 
 split-divider-color = "#3a3a3a"
 

@@ -5,6 +5,12 @@ if status is-interactive
     fish_config theme choose Nord
     set -g fish_color_autosuggestion 7b88a1
     set -g fish_color_comment 7b88a1 --italics
+    set -g fish_cursor_default block
+    set -g fish_cursor_insert block
+    set -g fish_cursor_replace_one block
+    set -g fish_cursor_replace block
+    set -g fish_cursor_visual block
+    set -g fish_cursor_external block
 end
 
 # Prompt
@@ -50,7 +56,6 @@ set -x FZF_DEFAULT_OPTS '--height 20%'
 abbr -a l "ls -l -a"
 abbr -a ls "ls -l -a"
 abbr -a vim "vim"
-abbr -a c "code --reuse-window"
 abbr -a .. "cd .."
 abbr -a ... "cd ../.."
 abbr -a reload "source ~/.config/fish/config.fish"
@@ -62,6 +67,7 @@ else
 end
 
 # Git
+abbr -a c c 
 abbr -a g git
 abbr -a gs "git status"
 abbr -a gd "git diff"
