@@ -359,9 +359,9 @@ require("lazy").setup({
                         local active = {
                                 a = { fg = "#dedede", bg = "#3a3a3a", gui = "bold" },
                                 b = { fg = "#b5b5b5", bg = "#242424" },
-                                c = { fg = "#b5b5b5", bg = "#000000" },
+                                c = { fg = "#b5b5b5", bg = "#0c0c0c" },
                         }
-                        local inactive = { fg = "#b5b5b5", bg = "#000000" }
+                        local inactive = { fg = "#b5b5b5", bg = "#0c0c0c" }
 
                         return {
                                 options = {
@@ -544,7 +544,7 @@ require("lazy").setup({
                 end,
                 config = function()
                         local function set_picker_colors()
-                                local background = "#000000"
+                                local background = "#0c0c0c"
                                 vim.api.nvim_set_hl(0, "FFFNormal", { fg = "#b5b5b5", bg = background })
                                 vim.api.nvim_set_hl(0, "FFFBorder", { fg = "#666666", bg = background })
                         end

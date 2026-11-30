@@ -11,7 +11,7 @@ for index = 0, 15 do
         vim.g["terminal_color_" .. index] = ansi[index]
 end
 
-local bg, fg = "#000000", ansi[7]
+local bg, fg = "#0c0c0c", ansi[7]
 local surface, selection, bright = ansi[0], "#3a3a3a", ansi[15]
 local highlights = {
         Normal = { fg = fg, bg = bg },
