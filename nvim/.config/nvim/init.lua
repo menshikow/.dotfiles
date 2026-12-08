@@ -79,10 +79,8 @@ vim.opt.smartcase = true
 -- never ever make my terminal beep
 vim.opt.vb = true
 
--- Ghostty's tmux mapping renders this insert-mode request as a steady bar.
-if vim.env.TMUX and vim.env.TERM_PROGRAM == "tmux" and vim.env.GHOSTTY_RESOURCES_DIR then
-        vim.opt.guicursor:append("i-ci-ve:blinkwait1-blinkon1-blinkoff1")
-end
+-- Use a steady vertical bar for text entry, including command-line and terminal input.
+vim.opt.guicursor:append("i-r-c-ci-cr-t:ver25-blinkon0")
 
 -- more useful diffs (nvim -d)
 --- by ignoring whitespace

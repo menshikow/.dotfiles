@@ -2,6 +2,9 @@
 # This makes Alacritty automatically reload whenever you save changes to this file!
 live_config_reload = true
 
+[cursor.style]
+shape = "Beam"
+
 [selection]
 # Automatically copies highlighted text straight to your Windows clipboard
 save_to_clipboard = true

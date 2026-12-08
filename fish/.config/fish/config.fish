@@ -6,11 +6,11 @@ if status is-interactive
     set -g fish_color_autosuggestion 7b88a1
     set -g fish_color_comment 7b88a1 --italics
     set -g fish_cursor_default block
-    set -g fish_cursor_insert block
-    set -g fish_cursor_replace_one block
-    set -g fish_cursor_replace block
+    set -g fish_cursor_insert line
+    set -g fish_cursor_replace_one line
+    set -g fish_cursor_replace line
     set -g fish_cursor_visual block
-    set -g fish_cursor_external block
+    set -g fish_cursor_external line
 end
 
 # Prompt
@@ -67,13 +67,14 @@ else
 end
 
 # Git
-abbr -a c c 
+abbr -a c code --reuse-window 
 abbr -a g git
 abbr -a gs "git status"
 abbr -a gd "git diff"
 abbr -a gc "git checkout"
 abbr -a ga "git add -p"
 abbr -a gah "git stash; and git pull --rebase; and git stash pop"
+abbr -a lgit "lazygit"
 
 # Functions
 
