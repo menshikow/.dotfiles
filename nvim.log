@@ -1,2 +1,5 @@
 WRN 2026-11-30T16:11:11.842 ?.6897     server_start:197: Failed to start server: operation not permitted: /var/folders/0h/x1cdp8bn0jj7gf1dkr06_phc0000gn/T/nvim.madonnaprayer/mqGtCX/nvim.6897.0
 WRN 2026-11-30T16:12:06.519 ?.7289     server_start:197: Failed to start server: operation not permitted: /var/folders/0h/x1cdp8bn0jj7gf1dkr06_phc0000gn/T/nvim.madonnaprayer/X2yWH1/nvim.7289.0
+WRN 2026-11-30T17:21:22.162 ?.11046    server_start:197: Failed to start server: operation not permitted: /var/folders/0h/x1cdp8bn0jj7gf1dkr06_phc0000gn/T/nvim.madonnaprayer/gi7JZM/nvim.11046.0
+WRN 2026-12-01T13:44:55.497 ?.19920    server_start:197: Failed to start server: operation not permitted: /var/folders/0h/x1cdp8bn0jj7gf1dkr06_phc0000gn/T/nvim.madonnaprayer/k66m4J/nvim.19920.0
+WRN 2026-12-01T13:45:28.164 ?.19951    server_start:197: Failed to start server: operation not permitted: /var/folders/0h/x1cdp8bn0jj7gf1dkr06_phc0000gn/T/nvim.madonnaprayer/rZrgl8/nvim.19951.0
