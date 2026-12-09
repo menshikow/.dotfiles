@@ -1,5 +1,5 @@
 # Near-black background and muted ANSI colors
-background = "#0c0c0c"
+background = "#000000"
 foreground = "#b5b5b5"
 selection-background = "#3a3a3a"
 selection-foreground = "#dedede"
